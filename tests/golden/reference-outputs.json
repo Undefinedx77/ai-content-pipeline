@@ -1,0 +1,88 @@
+{
+  "_note": "Full outputs of the reference JavaScript module (reference-logic/content-captions.mjs) on the sample briefs and mock model replies, recorded once when this repo was created. The TypeScript port must reproduce them exactly.",
+  "briefs": [
+    {
+      "id": "brief-001",
+      "prompt": {
+        "system": "You write short-form video titles and captions.\nReturn ONLY a JSON object. No markdown, no code fences, no commentary.\nShape: {\"<platform>\": {\"title\": string, \"caption\": string, \"hashtags\": string[]}} with one key per requested platform.\nUse \"\" for title on platforms without titles. Hashtags are single words without spaces.\nNever invent statistics, results, testimonials or claims about products you were not given.\nDo not add disclosures; they are appended automatically.",
+        "user": "Topic: Reading listing signals: days on market, price cuts and as-is language\nWorking title: 3 signs a house is a distressed-property opportunity\nAudience: new real estate investors\nTone: direct, practical, no hype\nWhat happens in the video: Faceless animated explainer. A narrator walks through three listing signals with on-screen callouts, then explains why none of them alone means a good deal.\nCall to action: Follow for part two on running the numbers\nPlatforms and limits:\n- youtube: title ≤ 100 chars, caption ≤ 5000 chars, ≤ 15 hashtags\n- tiktok: caption ≤ 2200 chars, ≤ 8 hashtags"
+      },
+      "outputs": {
+        "youtube": {
+          "title": "3 Listing Signals That Point to a Motivated Seller, and Why None of Them Is Enough on Its Own…",
+          "caption": "Days on market, price cuts and as-is language each tell you something about a seller. In this explainer we walk through all three and show why you still need to run the numbers before calling anyone.\n\n#realestate #investing #realestatetips\n\nMade with AI-generated visuals.",
+          "hashtags": [
+            "#realestate",
+            "#investing",
+            "#realestatetips"
+          ],
+          "requires_platform_ai_label": true
+        },
+        "tiktok": {
+          "title": "",
+          "caption": "3 listing signals every new investor should know. Part two covers the math.\n\n#realestate #investing #househunting\n\nMade with AI-generated visuals.",
+          "hashtags": [
+            "#realestate",
+            "#investing",
+            "#househunting"
+          ],
+          "requires_platform_ai_label": true
+        }
+      },
+      "warnings": [
+        "youtube: title truncated to 100 chars"
+      ]
+    },
+    {
+      "id": "brief-002",
+      "prompt": {
+        "system": "You write short-form video titles and captions.\nReturn ONLY a JSON object. No markdown, no code fences, no commentary.\nShape: {\"<platform>\": {\"title\": string, \"caption\": string, \"hashtags\": string[]}} with one key per requested platform.\nUse \"\" for title on platforms without titles. Hashtags are single words without spaces.\nNever invent statistics, results, testimonials or claims about products you were not given.\nDo not add disclosures; they are appended automatically.",
+        "user": "Topic: Five desk accessories that save space, with an honest pro and con for each\nWorking title: A compact desk setup for small spaces\nAudience: remote workers in small apartments\nTone: warm, honest, specific\nWhat happens in the video: Hands-only product video. Each accessory is shown in use for a few seconds, followed by one pro and one con on screen.\nCall to action: Links to every item are in the storefront\nPlatforms and limits:\n- instagram: caption ≤ 2200 chars, ≤ 5 hashtags\n- youtube: title ≤ 100 chars, caption ≤ 5000 chars, ≤ 15 hashtags"
+      },
+      "outputs": {
+        "instagram": {
+          "title": "",
+          "caption": "Five desk accessories that make a small space work, with one honest pro and con for each. My favorite is number three.\n\n#desksetup #smallspaces #wfh #homeoffice #organization\n\nAs an Amazon Associate I earn from qualifying purchases.",
+          "hashtags": [
+            "#desksetup",
+            "#smallspaces",
+            "#wfh",
+            "#homeoffice",
+            "#organization"
+          ],
+          "requires_platform_ai_label": false
+        },
+        "youtube": {
+          "title": "Compact Desk Setup: 5 Space-Saving Accessories, Honestly Reviewed",
+          "caption": "Every item shown in use, with a pro and a con on screen.\n\n#desksetup #homeoffice\n\nAs an Amazon Associate I earn from qualifying purchases.",
+          "hashtags": [
+            "#desksetup",
+            "#homeoffice"
+          ],
+          "requires_platform_ai_label": false
+        }
+      },
+      "warnings": []
+    },
+    {
+      "id": "brief-003",
+      "prompt": {
+        "system": "You write short-form video titles and captions.\nReturn ONLY a JSON object. No markdown, no code fences, no commentary.\nShape: {\"<platform>\": {\"title\": string, \"caption\": string, \"hashtags\": string[]}} with one key per requested platform.\nUse \"\" for title on platforms without titles. Hashtags are single words without spaces.\nNever invent statistics, results, testimonials or claims about products you were not given.\nDo not add disclosures; they are appended automatically.",
+        "user": "Topic: Turning messy prospect notes into a ranked call list with a transparent rubric\nWorking title: How automated lead scoring works for local service businesses\nAudience: owners of local service businesses\nTone: professional, plain English\nWhat happens in the video: Screen recording of the sample lead scorer: raw prospect notes go in, a scored list with reasons comes out.\nCall to action: Message me if you want to see it on your own lead list\nPlatforms and limits:\n- linkedin: caption ≤ 3000 chars, ≤ 5 hashtags"
+      },
+      "outputs": {
+        "linkedin": {
+          "title": "",
+          "caption": "Most small service businesses have more prospects than time. A transparent scoring rubric turns messy notes into a ranked call list, and every score comes with the reasons behind it, so the team trusts it.\n\n#automation #smallbusiness #sales",
+          "hashtags": [
+            "#automation",
+            "#smallbusiness",
+            "#sales"
+          ],
+          "requires_platform_ai_label": false
+        }
+      },
+      "warnings": []
+    }
+  ]
+}
