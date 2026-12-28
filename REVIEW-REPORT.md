@@ -5,11 +5,11 @@
 | Review | Status |
 |---|---|
 | Self-review during the build (Claude Code) | Done, below |
-| Joey Al | **Pending** |
-| Separate Claude session | **Pending** |
-| Gemini review | Not done (blocked); the "How this was built" line doesn't claim it |
+| Independent review | Separate Claude session on commit `a8f1fcf`, 2026-12-27. Findings: 0. |
+| Owner review (Joey Al) | Not yet recorded |
+| Gemini review | Not done: the CLI's free sign-in no longer supports this client. Not claimed anywhere |
 
-The README's "How this was built" line ("Built with Claude Code. Reviewed by Joey Al and in a separate Claude session.") is **pending** until both reviews above are done. If either doesn't happen, the line must be changed before the repo goes public.
+The README's "How this was built" line is: "Built with Claude Code. Independently reviewed in a separate Claude session. Details in REVIEW-REPORT.md." The owner review is added to it, and to this table, once Joey Al confirms he has read the README on GitHub.
 
 ## Phase 5 results (fresh clone, commit `ac19b82`)
 
@@ -34,7 +34,7 @@ The README's "How this was built" line ("Built with Claude Code. Reviewed by Joe
 
 ## Open items
 
-- The two pending reviews above.
+- The owner review (Joey Al), not yet recorded.
 - The cloud providers haven't been run against the live Gemini or OpenAI APIs (README says so).
 - Demo GIF placeholder in the README.
 
@@ -45,3 +45,7 @@ One pass of fixes before the owner's review, pushed as one push.
 - Coverage label corrected: the figures reported as lines (99.5% core, 97.6% all files) were statements. Lines are 99.4% and 98.6%.
 - Dependabot: the `actions/checkout` and `actions/setup-node` updates were merged after CI passed on each; the TypeScript 7 group PR was closed, and TypeScript major updates are now ignored in `.github/dependabot.yml` (see `docs/DECISIONS.md`).
 - Gate re-run in a fresh clone at `7889586`: canary caught by all three tools, gitleaks on full history clean, scanner with the private denylist 0 findings, 133 tests passed, two repeat runs green, demo green with a normal and an empty environment.
+
+## Independent review findings
+
+None for this repository in the separate Claude session's review of commit `a8f1fcf` (2026-12-27).
