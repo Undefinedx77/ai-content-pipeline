@@ -121,7 +121,7 @@ These numbers come from this repo's own test run on the synthetic samples, not f
 
 - **133 tests** in 9 files (vitest), all passing on Node 22. No test touches the network.
 - **Golden parity on all 3 sample briefs**, two ways: platforms and warnings match the reference results file (pinned by SHA-256), and the prompts and every output field (titles, captions, hashtags, label flag) match the full output of the reference JavaScript module.
-- **Coverage of `src/core`: 99.5% of lines, 98.2% of branches** (CI fails under 80%).
+- **Coverage of `src/core`: 99.4% of lines, 98.2% of branches** (CI fails under 80%).
 
 ## Security and privacy
 

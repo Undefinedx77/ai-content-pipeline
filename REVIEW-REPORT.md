@@ -18,7 +18,7 @@ The README's "How this was built" line ("Built with Claude Code. Reviewed by Joe
 | `npm ci`, `npm audit` | OK, 0 vulnerabilities |
 | typecheck (strict), lint | OK |
 | tests | 133 passed in 9 files, three runs, no flakes |
-| coverage | all files 97.6% lines / 94.3% branches; `src/core` 99.5% / 98.2% |
+| coverage | all files 98.6% lines / 94.3% branches; `src/core` 99.4% / 98.2% (statements: 97.6% and 99.5%) |
 | golden parity | 3/3 briefs on `expected-results.json` (platforms, warnings) and on the reference module's full outputs (prompts, titles, captions, hashtags, label flag) |
 | `npm run demo`, also with an empty environment | OK, no keys, no network |
 | built CLI (`npm run build`, `node dist/src/cli/index.js`) | OK |
@@ -37,3 +37,11 @@ The README's "How this was built" line ("Built with Claude Code. Reviewed by Joe
 - The two pending reviews above.
 - The cloud providers haven't been run against the live Gemini or OpenAI APIs (README says so).
 - Demo GIF placeholder in the README.
+
+## Fix pass (2026-12-27)
+
+One pass of fixes before the owner's review, pushed as one push.
+
+- Coverage label corrected: the figures reported as lines (99.5% core, 97.6% all files) were statements. Lines are 99.4% and 98.6%.
+- Dependabot: the `actions/checkout` and `actions/setup-node` updates were merged after CI passed on each; the TypeScript 7 group PR was closed, and TypeScript major updates are now ignored in `.github/dependabot.yml` (see `docs/DECISIONS.md`).
+- Gate re-run in a fresh clone at `7889586`: canary caught by all three tools, gitleaks on full history clean, scanner with the private denylist 0 findings, 133 tests passed, two repeat runs green, demo green with a normal and an empty environment.
