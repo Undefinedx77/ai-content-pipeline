@@ -37,3 +37,7 @@
 ## ADR-007: Node 22.13 or newer, Vitest 5
 
 Same tooling floor as the other repos. Node 20 reached end of life in April 2026. Node 22's `AbortSignal.any` and `AbortSignal.timeout` are used for cancellation.
+
+## ADR-008: TypeScript major updates wait for typescript-eslint
+
+Dependabot ignores TypeScript major versions (`.github/dependabot.yml`): the TypeScript 7 update failed `npm ci` because typescript-eslint 8.77 doesn't support it yet, so a major moves only by hand, once the linter does.
