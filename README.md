@@ -140,7 +140,7 @@ These were part of the June 2026 content-system design. None of them is in this 
 
 ## How this was built
 
-Built with Claude Code. Independently reviewed in a separate Claude session. Details in REVIEW-REPORT.md.
+Built with Claude Code. Independently reviewed in a separate Claude session, and reviewed by Joey Al. Details in REVIEW-REPORT.md.
 
 ## License and contact
 
