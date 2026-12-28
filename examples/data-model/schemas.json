@@ -1,0 +1,32 @@
+{
+  "_note": "Reconstructed database definitions replacing the June Notion workspace. Types use Notion names; every table also imports into Google Sheets, Airtable or Excel from data-model/csv.",
+  "content_calendar": {
+    "title_property": "Title",
+    "properties": {
+      "Title": "title",
+      "Topic": "rich_text",
+      "Platforms": {
+        "multi_select": [
+          "youtube",
+          "tiktok",
+          "instagram",
+          "linkedin"
+        ]
+      },
+      "Status": {
+        "select": [
+          "Idea",
+          "Scripted",
+          "Produced",
+          "Captioned",
+          "Scheduled",
+          "Published"
+        ]
+      },
+      "AI Visuals": "checkbox",
+      "Affiliate Links": "checkbox",
+      "Publish Date": "date",
+      "Caption Warnings": "rich_text"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "_note": "Payloads that must be rejected (or downgraded with a warning). Used by tests and by the n8n Code-node simulation.",
+  "briefs": [
+    {
+      "case": "no platforms",
+      "payload": {
+        "topic": "Anything",
+        "video_summary": "A video",
+        "platforms": []
+      },
+      "expect_error": "platforms must include"
+    },
+    {
+      "case": "unsupported platform",
+      "payload": {
+        "topic": "Anything",
+        "video_summary": "A video",
+        "platforms": [
+          "youtube",
+          "myspace"
+        ]
+      },
+      "expect_error": "unsupported platforms: myspace"
+    }
+  ]
+}
